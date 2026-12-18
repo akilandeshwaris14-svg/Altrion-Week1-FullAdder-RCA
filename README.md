@@ -26,4 +26,4 @@ The Verilog design was simulated successfully.
 All 512 test cases passed.
 
 ## Author
-[Your Name]
+[Akilandeshwari S]
