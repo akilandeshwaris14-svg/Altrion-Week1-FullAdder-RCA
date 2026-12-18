@@ -38,6 +38,6 @@ The combined output `{cout, sum}` should equal the 5-bit result of `a + b + cin`
 RTL and exhaustive testbench are provided. Add your own EPWave screenshot and personal details before submitting.
 
 ### Author
-Name: ____________________
-Course / Batch: ____________________
-Date: ____________________
+Name: Akilandeshwari S
+Course / Batch: VLSI DESIGN
+Date:18/12/2026
